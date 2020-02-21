@@ -51,99 +51,99 @@ Propriétés liées au container se trouvant au deuxième niveau de l’objet  :
 
 ## Text
 
-Properties related to the text displayed in the container on the second level of the object : tip.**text** 
+Propriétés liées au texte affiché dans le container se trouvant au deuxième niveau de l’objet : tip.**text** 
 
 | Formule | Description |
 | --- | --- |
-| **TextLabel** -> string<br>_Par défaut_ : Stylish example text<br>_Paramètre_ :<br> * Container text (string) | Text to be displayed. |
-| **TextFontColor** -> string<br>_Par défaut_ : black<br>_Paramètre_ :<br> * Font color (string) | Font color. |
-| **TextFontName** -> string<br>_Par défaut_ : Helvetica,Arial,MS Sans Sherif<br>_Paramètre_ :<br> * Font name (string) | Name of the font to use. Several fonts can be entered by separating them with a comma without spaces. The component will search for the first usable font available. |
-| **TextFontSize** -> longint<br>_Par défaut_ : 11<br>_Paramètre_ :<br> * Font size (longint) | Font size. |
-| **TextOpacity** -> longint<br>_Par défaut_ : 100<br>_Paramètre_ :<br> * Text opacity (longint) | Text opacity. Value expressed in percent  |
-| **TextRotation** -> string<br>_Par défaut_ : empty string<br>_Paramètre_ :<br> * Text rotation (string) | Rotation of the text :<br> - left<br> - right |
+| **TextLabel** -> string<br>_Par défaut_ : Texte d'example stylét<br>_Paramètre_ :<br> * Texte du conteneur (string) | Texte à afficher.  |
+| **TextFontColor** -> string<br>_Par défaut_ : black<br>_Paramètre_ :<br> * Couleur de police (string) | Couleur de police. |
+| **TextFontName** -> string<br>_Par défaut_ : Helvetica,Arial,MS Sans Sherif<br>_Paramètre_ :<br> * Nom de la police (string) | Nom de la police à utiliser. Plusieurs polices peuvent être entrées en les séparant par une virgule sans espace. Le composant recherchera la première police utilisable par rapport à votre OS. |
+| **TextFontSize** -> longint<br>_Par défaut_ : 11<br>_Paramètre_ :<br> * Taille de police (longint) | Taille de police. |
+| **TextOpacity** -> longint<br>_Par défaut_ : 100<br>_Paramètre_ :<br> * Opacité du texte (longint) | Opacité du texte. Valeur exprimée en pourcent  |
+| **TextRotation** -> string<br>_Par défaut_ : chaîne vide<br>_Paramètre_ :<br> * Rotation du texte (string) | Rotation du texte :<br> - left<br> - right |
 
 ## Arrow
 
-Properties related to the drawing of the Tip arrow on the second level of the object : tip.**arrow**
+Propriétés liées au dessin de la flèche du Tip se trouvant au deuxième niveau de l’objet : tip.**arrow**
 
 | Formule | Description |
 | --- | --- |
-| **ArrowPosition** -> string<br>_Par défaut_ : middle<br>_Paramètre_ :<br> * Arrow position (string) | Position of the arrow (see chapter Tooltips for the positions available). |
-| **ArrowHeight** -> longint<br>_Par défaut_ : 16<br>_Paramètre_ :<br> * Height (longint) | Height size of the arrow. |
-| **ArrowWidth** -> longint<br>_Par défaut_ : 20<br>_Paramètre_ :<br> * Width (longint) | Width size of the arrow. |
-| **ArrowOffset** -> longint<br>_Par défaut_ : 10<br>_Paramètre_ :<br> * Offset value (longint) | Allows you to add an offset of the arrow from its initial position related to the border (no effect when center and middle positions are set). |
-| **Curved** -> boolean<br>_Par défaut_ : False<br>_Paramètre_ :<br> * Curved arrow (boolean) | Allows to curve the angles of the arrow. |
-| **ArrowCurve** -> real<br>_Par défaut_ : 0.9<br>_Paramètre_ :<br> * Ratio (real) | Ratio to be applied to the angle of the arrow tip (see chapter Tooltips). |
-| **CornerCurveStart** -> real<br>_Par défaut_ : 0.5<br>_Paramètre_ :<br> * Ratio (real) | Ratio to be applied, which defines the starting point of the curve for both the start and end angles of the arrow (see chapter Tooltips). |
-| **CornerCurveEnd** -> real<br>_Default value_ : 0.15<br>_Paramètre_ :<br> * Ratio (real) | Ratio to be applied, which defines the end point of the curve for both the start and end angles of the arrow (see chapter Tooltips). |
+| **ArrowPosition** -> string<br>_Par défaut_ : middle<br>_Paramètre_ :<br> * Position de la flèche (string) | Position de la flèche au niveau du Tip. (voir dans le chapitre Les info-bulles les positions disponibles). |
+| **ArrowHeight** -> longint<br>_Par défaut_ : 16<br>_Paramètre_ :<br> * Hauteur (longint) | Taille en hauteur de la flèche. |
+| **ArrowWidth** -> longint<br>_Par défaut_ : 20<br>_Paramètre_ :<br> * Largeur (longint) | Taille en largeur de la flèche. |
+| **ArrowOffset** -> longint<br>_Par défaut_ : 10<br>_Paramètre_ :<br> * Valeur du décalage (longint) | Permet d’ajouter un décalage de la flèche par rapport à sa position initiale (aucun effet sur les positions center et middle). |
+| **Curved** -> boolean<br>_Par défaut_ : False<br>_Paramètre_ :<br> * Arrondir la flèche (boolean) | Permet d’arrondir les angles de la flèche. |
+| **ArrowCurve** -> real<br>_Par défaut_ : 0.9<br>_Paramètre_ :<br> * Ratio (real) | Ratio à appliquer sur l'angle de la pointe de la flèche (voir le chapitre sur les info-bulles). |
+| **CornerCurveStart** -> real<br>_Par défaut_ : 0.5<br>_Paramètre_ :<br> * Ratio (real) | Ratio à appliquer et qui permet de définir le point de départ de l'arrondi concernant les angles de départ et de fin de la flèche (voir le chapitre sur les info-bulles). |
+| **CornerCurveEnd** -> real<br>_Default value_ : 0.15<br>_Paramètre_ :<br> * Ratio (real) | Ratio à appliquer et qui permet de définir le point de fin de l'arrondi concernant les angles de départ et de fin de la flèche (voir le chapitre sur les info-bulles). |
 
 <br>
 
 ## Subform
 
-Properties related to the subform of the container at the second level of the object : tip.**subform**
+Propriétés liées au sous-formulaire du conteneur se trouvant au deuxième niveau de l’objet : tip.**subform**
 
 | Formule | Description |
 | --- | --- |
-| **SubformName** -> string<br>_Par défaut_ : empty string<br>_Paramètre_ :<br> * Name of the form in the Host database (string) | Name of the form associated with the container subform. |
+| **SubformName** -> string<br>_Par défaut_ : chaîne videg<br>_Paramètre_ :<br> * Nom du formulaire de la base Hôte (string) | Nom du formulaire associé au sous-formulaire du conteneur. |
 
 <br>
 
 ## Closebox
 
-Properties related to the closebox located at the second level of the object : tip.**closeBox**
+Propriétés liées à la closebox se trouvant au deuxième niveau de l’objet : tip.**closeBox**
 
 | Formule | Description |
 | --- | --- |
-| **CloseBoxDisplay** -> boolean<br>_Par défaut_ : False<br>_Paramètre_ :<br> * Display (boolean) | Display the closebox in the Tip container. When this value is set to true, the property "onClick" is also set to true. |
-| **ActivateOnClickCB** -> boolean<br>_Default value_ : False<br>_Paramètre_ :<br> * Enable the onClick event (boolean) | Enabling the onClick event of the closeBox. |
-| **CloseBoxSize** -> longint<br>_Par défaut_ : 5<br>_Paramètre_ :<br> * Size between 2 and 20 (longint) | Size of the closeBox. Must be a value between 2 min. and 20 max. |
+| **CloseBoxDisplay** -> boolean<br>_Par défaut_ : False<br>_Paramètre_ :<br> * Affichage (boolean) | Affichage de la closebox dans le Tip. Quand cette valeur est passé à vrai, la propriété « onClick » l’est aussi. |
+| **ActivateOnClickCB** -> boolean<br>_Default value_ : False<br>_Paramètre_ :<br> * Activer l'événement onClick (boolean) | Activation de l’évenement onClick de la closebox. |
+| **CloseBoxSize** -> longint<br>_Par défaut_ : 5<br>_Paramètre_ :<br> * Taille entre 2 et 20 (longint) | Taille de la closebox. Comprise entre 2 et 20. |
 
 <br>
 
 ## Animations
 
-Properties related to the animations on the second level of the object : tip.**animation**
+Propriétés liées aux animations se trouvant au deuxième niveau de l’objet : tip.**animation**
 
 | Formule | Description |
 | --- | --- |
-| **ActivateAnimation** -> boolean<br>_Par défaut_ : True<br>_Paramètre_ :<br> * Enable animations (boolean) | Enables animations (does not concern fade in and fade out). |
-| **AnimationRefresh** -> longint<br>_Par défaut_ : 20<br>_Paramètre_ :<br> * Refresh value (longint) | Refresh value of animations. Expressed in number of drawing refreshes per second. This value applies to animations and for Fade in and Fade out effects. |
+| **ActivateAnimation** -> boolean<br>_Par défaut_ : True<br>_Paramètre_ :<br> * Activer animations (boolean) | Active les animations (ne concerne pas le fade in ni le fade out). |
+| **AnimationRefresh** -> longint<br>_Par défaut_ : 20<br>_Paramètre_ :<br> * Valeur de rafraichissement (longint) | Valeur de rafraichissement des animations. Exprimé en nombre de rafraichissements par seconde. Cette valeur s'applique aux animations et pour les effets de Fade In et Fade Out. |
 
 <br>
 
 ## Blink
 
-Properties related to the Blink animation on the third level of the object : tip.animation.**blink**
+Propriétés liées à l’animation Blink se trouvant au troisième niveau de l’objet : tip.animation.**blink**
 
 | Formule | Description |
 | --- | --- |
-| **BlinkNumber** -> longint<br>_Par défaut_ : 0<br>_Paramètre_ :<br> * Number of effects (longint) | Number of Blink. |
-| **BlinkDuration** -> longint <br>_Par défaut_ : 1000<br>_Paramètre_ :<br> * Duration of a blink (longint) | Duration of a Blink (in milliseconds). |
-| **BlinkOn** -> longint <br>_Par défaut_ : 50<br>_Paramètre_ :<br> * Percent time for the Blink ON (longint) | Display time proportionally to the total duration of a blink (value in percent). |
+| **BlinkNumber** -> longint<br>_Par défaut_ : 0<br>_Paramètre_ :<br> * Nombre d'effet (longint) | Nombre de Blink. |
+| **BlinkDuration** -> longint <br>_Par défaut_ : 1000<br>_Paramètre_ :<br> * Durée d'un blink (longint) | Durée d’un Blink (en millisecondes). |
+| **BlinkOn** -> longint <br>_Par défaut_ : 50<br>_Paramètre_ :<br> * Pourcentage (longint) | Répartition du temps d'affichage par rapport à la durée d'un blink (valeur en pourcent). |
 
 <br>
 
 ## Jump
 
-Properties related to the Jump animation on the third level of the object : tip.animation.**jump**
+Propriétés liées à l’animation Jump se trouvant au troisième niveau de l’objet : tip.animation.**jump**
 
 | Formule | Description |
 | --- | --- |
-| **JumpNumber** -> longint<br>_Par défaut_ : 0<br>_Paramètre_ :<br> * Number of effects (longint) | Number of jump effects. |
-| **JumpDuration** -> longint <br>_Par défaut_ : 1000<br> _Paramètre_ :<br> * Duration of a jump (longint) | Duration of the jump effect, this includes the round trip (milliseconds). |
-| **JumpOffset** -> longint <br>_Par défaut_ : 20<br>_Paramètre_ :<br> * Jump distance (longint) | Distance to go for the jump effect. |
-| **JumpkOn** -> longint <br>_Par défaut_ : 50<br _Paramètre_ :<br> * Percent time for the Jump ON (longint) | Time of going up proportionally to the total duration of a jump (value in percent). |
+| **JumpNumber** -> longint<br>_Par défaut_ : 0<br>_Paramètre_ :<br> * Nombre d'effet (longint) | Nombre d’effet de jump. |
+| **JumpDuration** -> longint <br>_Par défaut_ : 1000<br> _Paramètre_ :<br> * Durée du jump (longint) | Durée de l’effet du jump, cela comprend l’aller et le retour (millisecondes). |
+| **JumpOffset** -> longint <br>_Par défaut_ : 20<br>_Paramètre_ :<br> * Distance du jump (longint) | Distance à parcourir pour l’effet de jump. |
+| **JumpkOn** -> longint <br>_Par défaut_ : 50<br _Paramètre_ :<br> * Pourcentage (longint) | Répartition du temps pour le Jump montant par rapport à la durée totale du Jump (valeur en pourcent) |
 
 <br>
 
 ## Fade in and out
 
-Properties related to the Fade effects on the third level of the object : tip.animation.**fade**
+Propriétés liées aux animations de Fade se trouvant au troisième niveau de l’objet  : tip.animation.**fade**
 
 | Formule | Description |
 | --- | --- |
-| **ActivateFadeIn** -> boolean<br>_Par défaut_ : False<br>_Paramètre_ :<br> * Enable effect (boolean) | Enables the fade in animation. |
-| **ActivateFadeOut** -> boolean<br>_Par défaut_ : False<br>_Paramètre_ :<br> * Enable effect (boolean) | Enables the fade out animation. |
-| **TimerFadeIn** -> longint<br>_Par défaut_ : 1000<br>_Paramètre_ :<br> * Duration (longint) | Duration of the fade in effect (milliseconds). |
-| **TimerFadeOut** -> longint<br>_Par défaut_ : 1000<br>_Paramètre_ :<br> * Duration (longint) | Duration of the fade out effect (milliseconds). |
+| **ActivateFadeIn** -> boolean<br>_Par défaut_ : False<br>_Paramètre_ :<br> * Activer l'effet (boolean) | Active l’animation fade in. |
+| **ActivateFadeOut** -> boolean<br>_Par défaut_ : False<br>_Paramètre_ :<br> * Activer l'effet (boolean) | Active l’animation fade out. |
+| **TimerFadeIn** -> longint<br>_Par défaut_ : 1000<br>_Paramètre_ :<br> * Durée (longint) | Durée de l'effet de fade in (milliseconds). |
+| **TimerFadeOut** -> longint<br>_Par défaut_ : 1000<br>_Paramètre_ :<br> * Durée (longint) | Durée de l'effet de fade out (milliseconds). |
