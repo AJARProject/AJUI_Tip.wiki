@@ -33,21 +33,21 @@ Propriétés liées au target se trouvant au deuxième niveau de l’objet : tip
 
 ## Container
 
-Properties related to the container on the second level of the object : tip.**container**
+Propriétés liées au container se trouvant au deuxième niveau de l’objet  : tip.**container**
 
 | Formule | Description |
 | --- | --- |
-| **BackgroundColor** -> string<br>_Par défaut_ : yellow<br> _Paramètre_ :<br> * Background color (string) | Background color of the container.<br><br>Can be either the name of the color (e.g. "red") or the hexa value representing the RGB color (e.g. "#FF0000"). |
-| **BackgroundOpacity** -> longint<br>_Par défaut_ : 50<br> _Paramètre_ :<br> * Opacity percentage (longint) | Container opacity. Value expressed in percent |
-| **BorderColor** -> string<br>_Par défaut_ : gray<br> _Paramètre_ :<br> * Border color (string) | Borders color.<br><br>Can be either the name of the color (e.g. "red") or the hexa value representing the RGB color (e.g. "#FF0000"). |
-| **BorderOpacity** -> longint<br>_Par défaut_ : 100<br> _Paramètre_ :<br> * Opacity percentage (longint) | Border opacity.   |
-| **BorderSize** -> longint<br>_Par défaut_ : 1<br> _Paramètre_ :<br> * Size (longint) | Border size. |
-| **CornerRadius** -> longint<br>_Par défaut_ : 5<br> _Paramètre_ :<br> * Radius value (longint) | Value of the radius applied to the 4 corners of the Tips. |
-| **Padding** -> longint<br>_Par défaut_ : 10<br> _Paramètre_ :<br> * Internal margin size (longint) | Contains the padding applied to the Tip. |
-| **TipboxMaxHeight** -> longint<br>_Par défaut_ : 0<br> _Paramètre_ :<br> * Maximum container height (longint) | Allows you define the maximum height of the text box in the container. Not taken into account if maxWidth is greater than zero. |
-| **TipboxMaxWidth** -> longint<br>_Par défaut_ : 0<br> _Paramètre_ :<br> * Maximum container width (longint) | Allows you to define the maximum width of the text box in the container. Has priority over maxHeight for practical reasons of resizing the area. |
-| **ActivateShadow** -> boolean<br>_Par défaut_ : False<br> _Paramètre_ :<br> * Enable/disable (boolean) | Enable the shadow effect. |
-| **ShadowOffset** -> longint<br>_Par défaut_ : 2<br> _Paramètre_ :<br> * Offset value (longint) | Shadow shift in relation to the tooltip. |
+| **BackgroundColor** -> string<br>_Par défaut_ : yellow<br> _Paramètre_ :<br> * Couleur de fond (string) | Couleur de fond du container.<br><br>Peut-être indifféremment le nom d'une couleur (Ex : "red") ou une valeur en hexa représentant la couleur RGB (Ex : "#FF0000") |
+| **BackgroundOpacity** -> longint<br>_Par défaut_ : 50<br> _Paramètre_ :<br> * Pourcentage d'opacité (longint) | Opacité du fond du container . Valeur en pourcent |
+| **BorderColor** -> string<br>_Par défaut_ : gray<br> _Paramètre_ :<br> * Couleur de bordure (string) | Couleur de la bordure.<br><br>Peut-être indifféremment le nom d'une couleur (Ex : "red") ou une valeur en hexa représentant la couleur RGB (Ex : "#FF0000") |
+| **BorderOpacity** -> longint<br>_Par défaut_ : 100<br> _Paramètre_ :<br> * Pourcentage d'opacité (longint) | Opacité de la bordure   |
+| **BorderSize** -> longint<br>_Par défaut_ : 1<br> _Paramètre_ :<br> * Taille (longint) | Taille de la bordure. |
+| **CornerRadius** -> longint<br>_Par défaut_ : 5<br> _Paramètre_ :<br> * Valeur du radius (longint) | Valeur du radius appliqué aux 4 angles du Tip. |
+| **Padding** -> longint<br>_Par défaut_ : 10<br> _Paramètre_ :<br> * Taille de la marge intérieur (longint) | Valeur du padding a appliqué au Tip. |
+| **TipboxMaxHeight** -> longint<br>_Par défaut_ : 0<br> _Paramètre_ :<br> * Hauteur maximum du conteneur (longint) | Permet de définir la hauteur maximum de la zone de texte dans le container. N’est pas pris en compte si maxWidth est supérieur à zéro. |
+| **TipboxMaxWidth** -> longint<br>_Par défaut_ : 0<br> _Paramètre_ :<br> * Largeur maximum du conteneur (longint) | Permet de définir la largeur maximum de la zone de texte dans le container. A la priorité sur maxHeight pour des raisons pratiques de redimensionnement de la zone. |
+| **ActivateShadow** -> boolean<br>_Par défaut_ : False<br> _Paramètre_ :<br> * Activer l'effet (boolean) | Activer l’effet d’ombre. |
+| **ShadowOffset** -> longint<br>_Par défaut_ : 2<br> _Paramètre_ :<br> * Valeur du décalage (longint) | Décalage de l’ombre par rapport à l’info-bulle. |
 
 ## Text
 
