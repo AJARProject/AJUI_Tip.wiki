@@ -132,7 +132,7 @@ Permets de sauvegarder le modèle dans le dossier sélectionné. Si vous aviez c
   <img src="https://github.com/AJARProject/AJUI_Tip/blob/master/wikiMedia/Lab/Lab_save.png">
 </p>
 
-Vous pouvez réaliser un quick save en utilisant **option + clic (mac)** ou **alt + clic (window)**, cela aura pour effet de passer la confirmation et de sauvegarder le template sur son même emplacement.
+Vous pouvez réaliser un quick save en utilisant **option + clic (mac)** ou **alt + clic (window)**, cela aura pour effet de passer la confirmation et de sauvegarder le template au même emplacement.
 
 <br>
 
