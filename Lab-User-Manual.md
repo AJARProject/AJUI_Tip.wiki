@@ -126,7 +126,7 @@ Allows you to save the template in the selected preference folder. If you had ch
   <img src="https://github.com/AJARProject/AJUI_Tip/blob/master/wikiMedia/Lab/Lab_save.png">
 </p>
 
-You can make a quick save using **option + click (mac)** or **alt + click (window)**, this will pass the confirmation and save the template on its same location.
+You can make a quick save using **option + click (mac)** or **alt + click (window)**, this will pass the confirmation and save the template in the same location.
 
 <br>
 
