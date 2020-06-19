@@ -136,3 +136,16 @@ Form.tip.Show()
 ## Bonnes pratiques de stockage des instances
 Il est recommandé d'utiliser un conteneur différent pour chaque tip différents. Un **tip** est différent lorsque son **tip** name change. Si vous définissez un tip "info" puis un tip "alert" constitué de propriétés spécifiques, il est recommandé d'utiliser un conteneur spécifique à chacune de ces définitions pour éviter des conflits d'instance lors d'animations (Ex: Form.info et Form.alert).
 
+# AJUI_Tip classe
+
+Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New AJUI_Tip** par l'appel de la classe Tip. Les fonctions de la classe Tip utilisent les mêmes noms et les mêmes paramètres que pour les formules obtenable par **New AJUI_Tip**. Les valeurs par défaut sont également les mêmes.
+
+La seule différence en terme de code se trouvent lors de la création de l'instance : 
+
+````
+  //avec les formules
+    $myTip:=new AJUI_Tip ()
+
+  //avec la classe
+    $myTip:= AJUI_Tip.new ()
+````
