@@ -8,10 +8,10 @@ Dans cette partie, nous décrivons la suite d’opération à réaliser afin de 
 
 ## Prerequisites
 
-**AJUI_Tip** possède un formulaire partagé (container) qui sert à créer visuellement l’ensemble des éléments du Tip. Cependant, il faut le rendre disponible au niveau du formulaire de l’application principale. Pour cela, AJUI Tip a besoin d’un objet sous-formulaire qui va servir de modèle. Cet objet est fourni avec la librairie "AJUI_Tip_Library.4IL" que vous pouvez ouvrir depuis votre application (/File/Open/Object Library...) et il vous suffira de faire glisser (Drag & Drop) l'objet "subform Tip" sur votre formulaire principal.
+**AJUI_Tip** possède un formulaire partagé (container) qui sert à créer visuellement l’ensemble des éléments du Tip. Cependant, il faut le rendre disponible au niveau du formulaire de l’application principale. Pour cela, AJUI Tip a besoin d’un objet sous-formulaire qui va servir de modèle. Cet objet est fourni avec la librairie [AJUI_Library](https://github.com/AJARProject/AJUI_Library) que vous pouvez ouvrir depuis votre application (/File/Open/Object Library...) et il vous suffira de faire glisser (Drag & Drop) l'objet "subform Tip" sur votre formulaire principal.
 
 <p align="center">
-  <img src="https://github.com/AJARProject/AJUI_Tip/blob/master/wikiMedia/Tip_library.png">
+  <img src="https://github.com/AJARProject/AJUI_Library/blob/master/wikiMedia/AJUI_Library.png">
 </p>
  
 Pourquoi cela ? Parce que lorsqu’on voudra afficher un Tip avec la méthode « Show », le composant va se baser sur le nom passé en propriétés pour voir si un objet Tip correspondant à celui-ci existe déjà. Si ce n’est pas le cas, il va dupliquer le sous-formulaire modèle que vous aurez ajouté et y associer une instance du formulaire partagé.
