@@ -33,7 +33,7 @@ La première étape consiste à appeler la méthode d’initialisation (new AJUI
 La deuxième étape consiste à utiliser les formules de votre objet afin de définir les propriétés de l’instance Tip selon vos besoins. Le minimum consiste à définir le nom d’une cible (target), c'est à dire l'objet de formulaire, auquel l’instance Tip sera attaché. Il est aussi possible de définir des coordonnées précises le cas échéant, si le tip ne s'applique pas à un objet 4D de formulaire. Ensuite il vous faut définir un nom qui restera associé à l'instance Tip. Et finalement assurez-vous de définir un texte à afficher. Ce texte pourra être du texte multistyle, il sera possible de mettre des mots ou lettres en gras, en italique ou en couleur à l’intérieur d’une zone de texte.
 
 
-```
+```4d
 $evt:=Form event code
 Case of
   :($evt=On Load)
@@ -48,7 +48,7 @@ End Case
 
 Pour finir, il faut utiliser la formule « Show » afin de lancer la génération de l'instance Tip. Faite-le par exemple sur un de vos objets de formulaire avec un évènement « On Clicked ».
 
-```
+```4d
 $evt:=Form event code
 Case of
   :($evt=On Clicked)
@@ -97,7 +97,7 @@ Passons à la mise en place des animations. Nous partons du principe que vous av
 
 La mise en place de ces deux effets est à peu près similaire. Il faut activer les effets (activateFadeIn, activateFadeOut) via les formules. Il est également possible de spécifier la durée de chaque effet.
 
-```
+```4d
 Form.tip.ActivateFadeIn (True)
 Form.tip.ActivateFadeOut (True)
 
@@ -112,7 +112,7 @@ Form.tip.Show()
 
 La mise en place de l’effet de clignotement (Blink) nécessite la définition de trois propriétés dont une obligatoire (BlinkNumber) qui définit le nombre de cycles de l’effet (une valeur de zéro n’activera pas l’effet). Les deux autres propriétés concernent la durée d’un cycle ainsi que la proportion de temps alloué (en pourcentage) à sa visibilité.
 
-```
+```4d
 Form.tip.BlinkNumber (5)
 Form.tip.BlinkDuration (1000)
 Form.tip.BlinkOn (50)
@@ -124,7 +124,7 @@ Form.tip.Show()
 
 La mise en place de l’effet de saut (Jump) est similaire à celle de l’effet de clignotement. Elle nécessite a minima de spécifier le nombre de cycles de l’effet. Il est également possible de modifier la durée d’un cycle, la distance à parcourir du saut et la répartition (en pourcentage) de la durée entre la phase aller et la phase retour.
 
-```
+```4d
 Form.tip.JumpNumber (3)
 Form.tip.JumpDuration (1000)
 Form.tip.JumpOn (50)
@@ -142,7 +142,7 @@ Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New AJUI_Tip*
 
 La seule différence en terme de code se trouvent lors de la création de l'instance : 
 
-````
+````4d
   //avec les formules
     $myTip:=new AJUI_Tip ()
 
