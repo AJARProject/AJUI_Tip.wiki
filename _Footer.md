@@ -1,1 +1,1 @@
-AJUI Tip 1.6.1 - Friday, 19 June 2020
+AJUI Tip 1.6.2 - Wednesday, 29 July 2020
